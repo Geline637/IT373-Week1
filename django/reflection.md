@@ -1,0 +1,6 @@
+Reflection
+
+Setting up the environment was a good learning experience that tested my problem-solving skills. One of the first challenges I encountered was ensuring that Python was installed with the correct version. At first, my computer don't a python, so I install it to match Django's requirements. Another difficulty was activating the virtual environment because I initially ran the wrong command for my operating system has a error so I search for the exact command and I also check the guides provided by After checking the documentation, I used the correct syntax, which solved the issue. Installing Django went smoothly, but I faced some errors when running the server. It turned out that my environment was not properly activated, so Django could not be recognized. Once I reactivated the venv, the runserver command worked, and I was able to confirm that the development server was running correctly.
+
+Finally, setting up Git with a remote repository required generating an SSH key and connecting it to my GitHub account. After testing the connection and pushing my first commit, everything worked fine. Overall, the process helped importance of me understand the carefully following instructions and verifying each step.
+
